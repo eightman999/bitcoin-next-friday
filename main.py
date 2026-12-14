@@ -1,7 +1,7 @@
 import os
 from pathlib import Path
 
-LINE = "Bitcoin next Friday: $94,250 - ETF inflows keep eating the order book while sellers run out of coins they actually want to sell."
+LINE = "Bitcoin next Friday: $97,400, because spot ETF inflows are absorbing every dip while exchange balances sit at multi-year lows into a quiet macro week."
 
 
 def main() -> None:
